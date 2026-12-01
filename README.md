@@ -24,6 +24,8 @@ Claude Code to) and publish by committing to GitHub — Hostinger deploys `main`
   soon" with an email button. Once the Zeffy bank account is linked and the campaign is ready,
   replace that box with a button linking to the Zeffy campaign URL
   (`https://www.zeffy.com/en-CA/donation-form/seeds-of-wealth-donations`).
+- **Cache-busting.** When you change `style.css` or `main.js`, bump the `?v=` number on their links in
+  every page so visitors get the new file right away.
 - **Pilot numbers** (12 youth, 6 sessions, 6 of 6 survey respondents, 2 cohorts) appear on the
   home and about pages. Update them when new cohort results are available.
 - **Photos.** Only one neutral stock photo is used (`sapling.jpg`, with a "stock photograph"
