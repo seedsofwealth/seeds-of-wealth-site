@@ -1,168 +1,166 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Join Our Volunteer Team Today | Seeds of Wealth</title>
-<meta name="description" content="Volunteer with Seeds of Wealth in Durham Region: help facilitate programs, support events, or join our board. Sign up and we'll follow up within 1-2 business days.">
-<meta property="og:title" content="Join Our Volunteer Team Today | Seeds of Wealth">
-<meta property="og:description" content="Volunteer with Seeds of Wealth in Durham Region: help facilitate programs, support events, or join our board. Sign up and we'll follow up within 1-2 business days.">
+<title>Volunteer With Seeds of Wealth | Durham Region, Ontario</title>
+<meta name="description" content="Volunteer with Seeds of Wealth in Durham Region: help facilitate youth financial literacy programs, support events or join our board. Sign up in two minutes.">
+<meta name="theme-color" content="#1e3d2f">
+<link rel="canonical" href="https://seedsofwealth.ca/join.html">
+<meta property="og:title" content="Volunteer With Seeds of Wealth | Durham Region, Ontario">
+<meta property="og:description" content="Volunteer with Seeds of Wealth in Durham Region: help facilitate youth financial literacy programs, support events or join our board. Sign up in two minutes.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://seedsofwealth.ca/join.html">
-<meta property="og:image" content="https://images.unsplash.com/photo-1580050512587-c1e17f90e65d?auto=format&fit=crop&w=1200&h=630&q=80">
+<meta property="og:image" content="https://seedsofwealth.ca/assets/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Seeds of Wealth: empowering youth to own their financial futures">
 <meta property="og:site_name" content="Seeds of Wealth">
+<meta property="og:locale" content="en_CA">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@seedsofwealthca">
-<meta name="twitter:title" content="Join Our Volunteer Team Today | Seeds of Wealth">
-<meta name="twitter:description" content="Volunteer with Seeds of Wealth in Durham Region: help facilitate programs, support events, or join our board. Sign up and we'll follow up within 1-2 business days.">
-<meta name="twitter:image" content="https://images.unsplash.com/photo-1580050512587-c1e17f90e65d?auto=format&fit=crop&w=1200&h=630&q=80">
-<link rel="canonical" href="https://seedsofwealth.ca/join.html">
-<link rel="icon" href="assets/images/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="twitter:title" content="Volunteer With Seeds of Wealth | Durham Region, Ontario">
+<meta name="twitter:description" content="Volunteer with Seeds of Wealth in Durham Region: help facilitate youth financial literacy programs, support events or join our board. Sign up in two minutes.">
+<meta name="twitter:image" content="https://seedsofwealth.ca/assets/images/og-image.jpg">
+<link rel="icon" href="assets/images/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/images/logo.png">
+<link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-serif-display-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to main content</a>
 
 <header class="site-header">
-  <nav class="nav">
+  <nav class="nav" aria-label="Main">
     <a href="index.html" class="nav-logo">
-      <img src="assets/images/logo.png" alt="Seeds of Wealth logo" onerror="this.style.display='none'">
+      <img src="assets/images/logo.png" alt="" width="38" height="38">
       <span>Seeds of Wealth</span>
     </a>
     <ul class="nav-links" id="primary-nav">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="programs.html">Programs</a></li>
-      <li><a href="join.html">Volunteer</a></li>
+      <li><a href="join.html" class="active" aria-current="page">Volunteer</a></li>
       <li><a href="contact.html">Contact</a></li>
-      <li><a href="donate.html" class="nav-donate">Donate</a></li>
+      <li><a href="donate.html" class="nav-donate">Support</a></li>
     </ul>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">&#9776;</button>
+    <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">&#9776;</button>
   </nav>
 </header>
 
-<main id="main">
-  <section class="section section--tight container">
-    <span class="eyebrow">Join Us</span>
-    <h1>Sign up today to lend a hand and support our mission</h1>
-  </section>
+<main id="main" tabindex="-1">
+<section class="page-title container">
+  <span class="eyebrow">Join Us</span>
+  <h1>Volunteer with Seeds of Wealth</h1>
+  <p class="intro">Lend your time to help Durham Region youth build lasting financial confidence.</p>
+</section>
 
-  <section class="section section--cream">
-    <div class="container grid grid--split-b">
-      <div>
-        <div class="setup-banner">
-          <strong>Setup needed:</strong> this form currently posts to a placeholder. Create a free form endpoint at
-          <a href="https://formspree.io" target="_blank" rel="noopener">formspree.io</a> and replace <code>YOUR_FORM_ID</code>
-          in the form's <code>action</code> attribute below (or swap in a Google Form embed instead). Remove this banner once it's wired up.
+<section class="section section--cream">
+  <div class="container grid grid--split-b">
+    <div>
+      <h2>Join our volunteer team</h2>
+      <div class="form-status" id="join-status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+      <form class="stacked-form" id="join-form" action="https://docs.google.com/forms/d/e/1FAIpQLSfIBMuv2u7Ekxip6t7jDGuKcY2AU4h4d9jV6Qto3Tw6UlxKOg/formResponse" method="POST" data-google-form data-success-target="join-status" novalidate>
+        <p class="form-note">Fields marked <span aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.</p>
+        <div>
+          <label for="name">Full name <span aria-hidden="true">*</span></label>
+          <input type="text" id="name" name="entry.773328260" autocomplete="name" required aria-required="true">
         </div>
-
-        <h2>Join Our Team</h2>
-        <form class="stacked-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-          <div>
-            <label for="name">Full Name</label>
-            <input type="text" id="name" name="name" required>
-          </div>
-          <div>
-            <label for="email">Email Address *</label>
-            <input type="email" id="email" name="email" required>
-          </div>
-          <div>
-            <label for="phone">Phone Number</label>
-            <input type="tel" id="phone" name="phone">
-          </div>
-          <div>
-            <label for="interest">Area of Interest</label>
-            <select id="interest" name="interest">
-              <option>Program facilitation</option>
-              <option>Social media / content</option>
-              <option>Event support</option>
-              <option>Board / governance</option>
-              <option>Not sure yet</option>
-            </select>
-          </div>
-          <div>
-            <label for="message">Tell us a bit about yourself</label>
-            <textarea id="message" name="message" rows="4"></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary">Join Us</button>
-          <p class="form-note">Ready to lend a hand? We'll follow up by email within 1&ndash;2 business days.</p>
-        </form>
-      </div>
-
-      <img src="https://images.unsplash.com/photo-1580050512587-c1e17f90e65d?auto=format&fit=crop&w=700&h=560&q=80" alt="A group of smiling volunteers working together outdoors" width="700" height="560" loading="lazy" decoding="async">
+        <div>
+          <label for="email">Email address <span aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="entry.1797435905" autocomplete="email" required aria-required="true">
+        </div>
+        <div>
+          <label for="phone">Phone number (optional)</label>
+          <input type="tel" id="phone" name="entry.1751873183" autocomplete="tel">
+        </div>
+        <div>
+          <label for="interest">Area of interest</label>
+          <select id="interest" name="entry.377429985">
+            <option value="">Choose one&hellip;</option>
+            <option>Program facilitation</option>
+            <option>Social media / content</option>
+            <option>Event support</option>
+            <option>Board / governance</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">Tell us a bit about yourself</label>
+          <textarea id="message" name="entry.1199159824" rows="4"></textarea>
+        </div>
+        <div class="honeypot" aria-hidden="true"><label>Leave this field empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <button type="submit" class="btn btn-primary">Send my details</button>
+        <p class="form-note">We will follow up by email within 1&ndash;2 business days. We use your details only to respond about volunteering. See our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+      </form>
     </div>
-  </section>
+    <aside class="card" aria-labelledby="help-heading">
+      <h3 id="help-heading">How volunteers help</h3>
+      <ul class="check-list">
+        <li>Program facilitation and session support</li>
+        <li>Community outreach and event support</li>
+        <li>Social media and content</li>
+        <li>Board and governance (we are recruiting independent directors)</li>
+      </ul>
+      <p>High school co-op students and college or university field placements are welcome.</p>
+    </aside>
+  </div>
+</section>
 
-  <section class="section section--dark">
-    <div class="container" style="max-width:760px;">
-      <div class="text-center" style="margin-bottom:32px;">
-        <span class="eyebrow">FAQs</span>
-        <h2>Volunteering with Seeds of Wealth</h2>
-      </div>
-      <div class="faq-item">
-        <h3>How do I volunteer?</h3>
-        <p>Fill out the form above to join our volunteer team, and we'll reach out with next steps.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Who can volunteer?</h3>
-        <p>Anyone passionate about our mission and ready to help is welcome, including high school co-op students and post-secondary field placements.</p>
-      </div>
-      <div class="faq-item">
-        <h3>What tasks are involved?</h3>
-        <p>Volunteers assist with program facilitation, community outreach, event support, and spreading awareness.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Is training provided?</h3>
-        <p>Yes &mdash; we offer guidance to help you feel confident in your role before your first session.</p>
-      </div>
-      <div class="faq-item">
-        <h3>How do I get updates?</h3>
-        <p>We keep volunteers informed through regular email updates.</p>
-      </div>
+<section class="section section--dark" aria-labelledby="faq-heading">
+  <div class="container narrow">
+    <div class="section-head">
+      <span class="eyebrow">FAQs</span>
+      <h2 id="faq-heading">Volunteering with Seeds of Wealth</h2>
     </div>
-  </section>
+    <div class="faq-item"><h3>How do I volunteer?</h3><p>Fill out the form above and we will reach out with next steps.</p></div>
+    <div class="faq-item"><h3>Who can volunteer?</h3><p>Anyone passionate about our mission and ready to help is welcome, including high school co-op students and post-secondary field placements.</p></div>
+    <div class="faq-item"><h3>What tasks are involved?</h3><p>Volunteers assist with program facilitation, community outreach, event support and spreading awareness.</p></div>
+    <div class="faq-item"><h3>Is training provided?</h3><p>Yes. We offer guidance to help you feel confident in your role before your first session.</p></div>
+    <div class="faq-item"><h3>How do I get updates?</h3><p>We keep volunteers informed through email updates.</p></div>
+  </div>
+</section>
+
 </main>
 
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img src="assets/images/logo.png" class="footer-logo" alt="Seeds of Wealth logo" onerror="this.style.display='none'">
+        <img src="assets/images/logo.png" class="footer-logo" alt="" width="34" height="34">
         <p>Empowering youth to understand, grow, and own their financial futures.</p>
         <div class="social-links">
-          <a href="https://www.instagram.com/seedsofwealthca" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)">Instagram</a>
-          <a href="https://x.com/seedsofwealthca" target="_blank" rel="noopener" aria-label="X, formerly Twitter (opens in a new tab)">X</a>
-          <a href="https://facebook.com/seedsofwealthca" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)">Facebook</a>
+          <a href="https://www.instagram.com/seedsofwealthca" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)">Instagram</a>
+          <a href="https://x.com/seedsofwealthca" target="_blank" rel="noopener noreferrer" aria-label="X, formerly Twitter (opens in a new tab)">X</a>
+          <a href="https://facebook.com/seedsofwealthca" target="_blank" rel="noopener noreferrer" aria-label="Facebook (opens in a new tab)">Facebook</a>
         </div>
       </div>
       <div>
-        <h4>Links</h4>
+        <h2 class="footer-heading">Explore</h2>
         <p><a href="about.html">About</a></p>
         <p><a href="programs.html">Programs</a></p>
         <p><a href="join.html">Volunteer</a></p>
-        <p><a href="donate.html">Donate</a></p>
+        <p><a href="donate.html">Support</a></p>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h2 class="footer-heading">Contact</h2>
         <p><a href="mailto:info@seedsofwealth.ca">info@seedsofwealth.ca</a></p>
         <p>Ajax, Ontario &middot; Durham Region</p>
       </div>
       <div>
-        <h4>Legal</h4>
+        <h2 class="footer-heading">Legal</h2>
         <p><a href="terms.html">Terms and Conditions</a></p>
         <p><a href="privacy-policy.html">Privacy Policy</a></p>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 17460724 Canada Foundation, operating as Seeds of Wealth. All rights reserved.</span>
+      <span>&copy; 2026 17460724 Canada Foundation, operating as Seeds of Wealth. A federally incorporated not-for-profit; CRA charitable registration in progress.</span>
       <span>Ajax, Ontario, Canada</span>
     </div>
   </div>
 </footer>
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

@@ -1,56 +1,83 @@
-# Seeds of Wealth — Website (rebuilt as static HTML/CSS/JS)
+# Seeds of Wealth — Website (static HTML/CSS/JS)
 
-This replaces the Hostinger Website Builder version of seedsofwealth.ca with a plain,
-code-based site: no page builder lock-in, and Claude Code can edit it directly going forward.
+The code behind seedsofwealth.ca. Plain files, no page builder: edit them directly (or ask
+Claude Code to) and publish by committing to GitHub — Hostinger deploys `main` automatically.
 
 ## What's in here
 
-- `index.html`, `about.html`, `programs.html`, `join.html`, `contact.html`, `donate.html`,
-  `terms.html`, `privacy-policy.html` — one file per page, easy to edit individually
-- `assets/css/style.css` — all styling (forest green + gold, DM Serif Display / Inter / DM Mono)
-- `assets/js/main.js` — mobile menu toggle + donate amount buttons
-- `assets/images/` — put your logo file here (see below)
+- `index.html`, `about.html`, `programs.html`, `join.html`, `contact.html`, `donate.html`
+  (the "Support" page), `terms.html`, `privacy-policy.html`, `404.html`
+- `assets/css/style.css` — all styling; `assets/js/main.js` — menu + form handling
+- `assets/fonts/` — self-hosted fonts (no Google Fonts requests)
+- `assets/images/` — `logo.png` (icon), `logo-full.png` (icon + wordmark), `og-image.*` (social
+  share card), `sapling.jpg` (stock photo)
+- `.htaccess` (security headers, caching, 404 page), `robots.txt`, `sitemap.xml`
 
-Content was pulled from your real program docs and Impact One-Pager in Google Drive, not
-the old site — a few things on the live site were placeholder text from the page builder
-(wrong program names, a fake phone number/address, and a false "CRA tax receipt" claim).
-Those are fixed here.
+## How things work
 
-## 3 things to finish before this goes live
+- **Forms.** The volunteer (`join.html`) and contact (`contact.html`) forms send responses to two
+  Google Forms in the info@ Google account ("Seeds of Wealth - Volunteer Sign-up" and
+  "Seeds of Wealth - Contact"). Email notifications for new responses are switched on. The form
+  IDs and field IDs are in the `<form action>` and `name="entry...."` attributes — if a Google
+  Form's questions change, update the matching `entry` IDs.
+- **Online donations (Zeffy).** Not live yet. `donate.html` shows "Online giving is opening
+  soon" with an email button. Once the Zeffy bank account is linked and the campaign is ready,
+  replace that box with a button linking to the Zeffy campaign URL
+  (`https://www.zeffy.com/en-CA/donation-form/seeds-of-wealth-donations`).
+- **Pilot numbers** (12 youth, 6 sessions, 6 of 6 survey respondents, 2 cohorts) appear on the
+  home and about pages. Update them when new cohort results are available.
+- **Photos.** Only one neutral stock photo is used (`sapling.jpg`, with a "stock photograph"
+  caption). Replace with real program photos once BGC Durham's consent forms cover publicity use.
 
-1. **Logo file.** I couldn't download your logo from this sandbox (network restriction), so
-   every page currently references it — add your real logo file at
-   `assets/images/logo.png` (same filename, so nothing else needs to change).
+## Publishing
 
-2. **Donation link** (`donate.html`). The "Donate Now" button currently points to `href="#"`.
-   Get a donate link from PayPal (paypal.com/ca/webapps/mpp/donate-with-paypal) or a Stripe
-   Payment Link (dashboard.stripe.com/payment-links), then paste it into that `href`.
+Commit changes to the `main` branch of github.com/seedsofwealth/seeds-of-wealth-site. Hostinger
+(hPanel > the site > Git) auto-deploys within about a minute. Only publish what belongs on the
+public website: the `grants/` and `sponsorship/` folders below are internal tools and are
+intentionally **not** deployed.
 
-3. **Form endpoint** (`join.html` and `contact.html`). Both forms currently submit to
-   `https://formspree.io/f/YOUR_FORM_ID`, a placeholder. Create a free form at
-   formspree.io, then replace `YOUR_FORM_ID` in both files' `<form action="...">` line.
-   (Alternative: swap in a Google Form embed instead of Formspree if you'd rather have
-   submissions land straight into a Sheet.)
+## Grant workflow support
 
-Each of these has a yellow banner on the page itself as a reminder — delete the
-`<div class="setup-banner">...</div>` block once you've wired the real link/ID in.
+There are two ways to use this — they're independent of each other, so pick whichever
+fits how you work (or use both, they just don't sync automatically).
 
-## How to publish this
+### The app (`grants/app.html`) — recommended
 
-1. **Create a GitHub repo** (github.com → New repository), then upload this whole folder
-   (drag-and-drop works fine, or `git init && git add . && git commit -m "init" && git push`
-   if you're comfortable with git).
-2. **Connect it to Hostinger:** in hPanel, go to Websites → your site → Git, and point it at
-   this repo. Hostinger will pull the files and serve them as your static site. (This
-   replaces the Website Builder — you may need to switch your site type in hPanel to
-   "regular hosting" first if it's currently locked to Website Builder.)
-3. **Future edits:** once this is a real repo, you can `cd` into it and run `claude` (Claude
-   Code) any time you want changes — "update the donate page," "add a testimonials
-   section," etc. — and it'll edit the files directly instead of you touching code by hand.
+A self-contained page: paste a funder's guidelines, click Generate, and it produces a
+requirements summary, an eligibility checklist, and a draft application, all in your
+browser. Open it directly (`grants/app.html`) or, once this is published, at
+`seedsofwealth.ca/grants/app.html`. It's not linked from the public nav — it's marked
+`noindex` and meant for internal use only, but the URL isn't secret, so don't put
+anything you wouldn't want a stranger to see in it.
+
+- **Needs your own Anthropic API key** (console.anthropic.com) — enter it once under
+  "API key & model settings"; it's stored only in that browser's local storage, and
+  usage is billed to your account. Don't do this on a shared/public computer.
+- The **Org Profile** and **Answer Bank** tabs hold the same source-of-truth info as
+  the `grants/*.md` files below, seeded with the same content — but they're editable
+  independently, stored in browser local storage. Edits in the app don't write back to
+  the `.md` files, and vice versa, so treat one as your primary copy.
+- Everything (funders, profile edits, answer bank) lives in that browser's local
+  storage only — it won't show up in git, and clearing browser data or switching
+  browsers/devices loses it. Use "Copy as Markdown" / "Download .md" per funder to keep
+  a durable copy of anything important.
+
+### The `claude` skill (`.claude/skills/grants/`) — for terminal use
+
+Same idea, run conversationally: `cd` into this repo, run `claude`, and ask things like
+"summarize this grant: [paste guidelines]" — it reads/writes `grants/org-profile.md`,
+`grants/repeat-questions.md`, and `grants/funders/<slug>/` as real files in the repo
+(so they do show up in git, unlike the app's local-storage data).
+
+### Either way
+
+`grants/org-profile.md` (and the app's Org Profile tab) currently has several
+`[NEEDS INPUT]` gaps — budget figures, ED bio, CRA registration number, etc. Fill those
+in as they become available; they directly limit how strong a draft either tool can
+produce, and both are instructed to flag gaps rather than invent numbers.
 
 ## Notes
 
-- Photos are hotlinked from Unsplash (same images the old site used) — fine to keep, or
-  swap for your own photos from BGC Durham sessions once you have them.
-- Stats shown (12 youth / 6 sessions / 6 programs) reflect the BGC Durham pilot per your
-  June 2026 Impact One-Pager. Update these once you have new pilot data.
+- Content reflects the October 18, 2026 Organization Overview & Case for Support: only Digital
+  Wealth 101 has been delivered; other programs are labelled "designed" or "in development".
+- Cohort 1 ran for ages 14-17 (not 10-17 as some older one-pagers say).
