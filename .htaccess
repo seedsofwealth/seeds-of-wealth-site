@@ -7,6 +7,28 @@ Options -Indexes
   RewriteEngine On
   RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
   RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+
+  # Send http to https (Search Console flagged the old http home page)
+  RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+  # Send /index.html to the home page
+  RewriteCond %{THE_REQUEST} \s/index\.html[\s?] [NC]
+  RewriteRule ^index\.html$ https://seedsofwealth.ca/ [R=301,L]
+
+  # Send old addresses without .html to the new pages
+  RewriteRule ^about/?$ https://seedsofwealth.ca/about.html [R=301,L]
+  RewriteRule ^programs/?$ https://seedsofwealth.ca/programs.html [R=301,L]
+  RewriteRule ^funders/?$ https://seedsofwealth.ca/funders.html [R=301,L]
+  RewriteRule ^join/?$ https://seedsofwealth.ca/join.html [R=301,L]
+  RewriteRule ^donate/?$ https://seedsofwealth.ca/donate.html [R=301,L]
+  RewriteRule ^contact/?$ https://seedsofwealth.ca/contact.html [R=301,L]
+  RewriteRule ^terms/?$ https://seedsofwealth.ca/terms.html [R=301,L]
+  RewriteRule ^privacy-policy/?$ https://seedsofwealth.ca/privacy-policy.html [R=301,L]
+
+  # Old page Google still tries (Search Console shows it as Not found)
+  RewriteRule ^about1/?$ https://seedsofwealth.ca/about.html [R=301,L]
 </IfModule>
 
 <IfModule mod_headers.c>
