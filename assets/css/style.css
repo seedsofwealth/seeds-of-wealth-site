@@ -380,3 +380,19 @@ dl.facts > div { display: grid; grid-template-columns: 220px 1fr; gap: 12px 28px
 dl.facts dt { font-weight: 600; color: var(--forest-dark); }
 dl.facts dd { margin: 0; color: var(--ink-soft); }
 @media (max-width: 780px) { dl.facts > div { grid-template-columns: 1fr; gap: 4px; } }
+
+/* Founder sections (Dec 2026) */
+.founder { display: grid; grid-template-columns: 380px 1fr; gap: 56px; align-items: center; }
+.founder--compact { grid-template-columns: 220px 1fr; gap: 40px; }
+.founder-photo { margin: 0; }
+.founder-photo img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; background: var(--cream); border: 6px solid var(--paper); box-shadow: var(--shadow); }
+.founder-sign { margin-top: 1.4em; line-height: 1.4; }
+.founder-sign strong { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; font-size: 1.25rem; color: var(--forest); }
+.photo--portrait img { aspect-ratio: 1 / 1; object-position: center top; background: #fff; }
+.story p { font-size: 1.08rem; }
+.story-bio { font-size: 0.95rem !important; color: var(--ink-soft); border-top: 1px solid rgba(30, 61, 47, 0.15); padding-top: 1em; margin-top: 1.6em; }
+@media (max-width: 900px) {
+  .founder, .founder--compact { grid-template-columns: 1fr; gap: 28px; text-align: left; }
+  .founder-photo { max-width: 260px; }
+  .founder--compact .founder-photo { max-width: 180px; }
+}
