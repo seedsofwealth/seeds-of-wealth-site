@@ -28,6 +28,8 @@ Claude Code to) and publish by committing to GitHub. Hostinger deploys `main` au
   every page so visitors get the new file right away.
 - **Pilot numbers** (12 youth, 6 sessions, 6 of 6 survey respondents, 2 cohorts) appear on the
   home and about pages. Update them when new cohort results are available.
+- **Upcoming cohorts** (Cohort 3 at BGC Durham in Oshawa, Feb or Mar 2027; Cohort 4, fall 2027)
+  appear on home, about, programs, funders and donate. Update when dates are confirmed.
 - **Photos.** Only one neutral stock photo is used (`sapling.jpg`, with a "stock photograph"
   caption). Replace with real program photos once BGC Durham's consent forms cover publicity use.
 
