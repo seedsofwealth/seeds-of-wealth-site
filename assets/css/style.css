@@ -513,3 +513,8 @@ dl.facts dd { margin: 0; color: var(--ink-soft); }
   .tier-grid { grid-template-columns: 1fr; }
   .check-list--two { columns: 1; }
 }
+
+/* Cost of one cohort (Dec 2026) */
+.cohort-cost { display:inline-flex; align-items:baseline; gap:10px; flex-wrap:wrap; justify-content:center; margin:22px auto 0; padding:12px 22px; background:var(--tint); border:1px solid var(--border); border-radius:999px; color:var(--ink); font-size:1.05rem; }
+.cohort-cost-amount { font-family:'DM Serif Display', serif; font-size:1.6rem; color:var(--forest); }
+@media (max-width:640px){ .cohort-cost { border-radius:var(--radius); } }
