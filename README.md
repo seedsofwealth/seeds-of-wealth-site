@@ -26,7 +26,7 @@ Claude Code to) and publish by committing to GitHub. Hostinger deploys `main` au
   (`https://www.zeffy.com/en-CA/donation-form/seeds-of-wealth-donations`).
 - **Cache-busting.** When you change `style.css` or `main.js`, bump the `?v=` number on their links in
   every page so visitors get the new file right away.
-- **Pilot numbers** (12 youth, 6 sessions, 6 of 6 survey respondents, 2 cohorts) appear on the
+- **Pilot numbers** (12 youth, 6 sessions, 8 of 12 youth answered the survey, all 8 would recommend it, 2 cohorts) appear on the
   home and about pages. Update them when new cohort results are available.
 - **Upcoming cohorts** (Cohort 3 at BGC Durham in Oshawa, Feb or Mar 2027; Cohort 4, fall 2027)
   appear on home, about, programs, funders and donate. Update when dates are confirmed.
